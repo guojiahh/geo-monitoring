@@ -7,6 +7,6 @@
 | 雅诗兰黛 | AI 可见度检测 v08 | [网页博物馆](https://html-gallery.juzibot.com/n/geo/estee-lauder-ai-visibility-202611) |
 | RIO 锐澳 | GEO 监测 v06 | [网页博物馆](https://html-gallery.juzibot.com/n/geo/rio-geo-20261125) |
 
-RIO 锐澳的站点副本清理了四条微信公众号引用链接的分享参数，保留引用、指标和报告正文。雅诗兰黛沿用公开发布的独立 HTML。
+RIO 锐澳的站点副本清理了四条微信公众号引用链接的分享参数，保留引用、指标和报告正文。雅诗兰黛沿用已公开报告，两份原 PDF 通过页面链接按需下载。
 
 [本地构建方法](../../examples/README.md#本地构建演示站点)

@@ -22,6 +22,8 @@ ASSETS = (
     "demo.js",
     "showcase/estee-lauder.html",
     "showcase/estee-lauder-preview.png",
+    "showcase/estee-lauder-source.pdf",
+    "showcase/estee-lauder-supplement.pdf",
     "showcase/rio.html",
     "showcase/rio-preview.jpg",
 )
