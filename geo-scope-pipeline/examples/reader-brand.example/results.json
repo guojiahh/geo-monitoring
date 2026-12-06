@@ -1,0 +1,229 @@
+{
+  "_说明": "离线演示数据。品牌、平台展示名、回答、引用和评分均为虚构示例。",
+  "meta": {
+    "brand": "澄湾清洁",
+    "aliases": [
+      "澄湾清洁"
+    ],
+    "industry": "家庭清洁电器",
+    "platforms": [
+      {
+        "tag": "doubao",
+        "label": "演示平台 A",
+        "weight": 0.5,
+        "web_search": true,
+        "samples": 1
+      },
+      {
+        "tag": "qwen",
+        "label": "演示平台 B",
+        "weight": 0.5,
+        "web_search": true,
+        "samples": 1
+      }
+    ],
+    "collected_start": "2026-11-01T10:00:00+08:00",
+    "collected_end": "2026-11-01T10:10:00+08:00",
+    "n_questions": 5,
+    "n_calls": 10
+  },
+  "competitors": [
+    "杉路智扫",
+    "松屿净家",
+    "渡禾家务",
+    "原柏智洁"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "tier": "L1",
+      "track": "家庭清洁",
+      "intent": "需求探索",
+      "persona": "养宠家庭",
+      "text": "家里有猫，怎么减少地毯上的浮毛？"
+    },
+    {
+      "id": "q002",
+      "tier": "L2",
+      "track": "扫地机选购",
+      "intent": "选购比较",
+      "persona": "养宠家庭",
+      "text": "养宠家庭选扫地机器人，优先看哪些配置？"
+    },
+    {
+      "id": "q003",
+      "tier": "L3",
+      "track": "扫地机选购",
+      "intent": "选购筛选",
+      "persona": "小户型家庭",
+      "source_concern": "基站占地",
+      "text": "走廊不到一米宽，哪些扫地机器人基站更容易摆放？"
+    },
+    {
+      "id": "q004",
+      "tier": "L4",
+      "track": "品牌印象",
+      "intent": "评价",
+      "persona": "养宠家庭",
+      "text": "澄湾清洁的扫地机器人值得给养猫家庭买吗？"
+    },
+    {
+      "id": "q005",
+      "tier": "L4",
+      "track": "品牌印象",
+      "intent": "认知",
+      "persona": "小户型家庭",
+      "text": "澄湾清洁的扫地机器人通常面向什么样的家庭？"
+    }
+  ],
+  "responses": [
+    {
+      "id": "q001-doubao-1",
+      "question_id": "q001",
+      "platform_tag": "doubao",
+      "answer_text": "先用橡胶刷收拢地毯浮毛，再定期用吸尘器清理。",
+      "mentioned": false,
+      "position": null,
+      "brand_order": [],
+      "citations": []
+    },
+    {
+      "id": "q001-qwen-1",
+      "question_id": "q001",
+      "platform_tag": "qwen",
+      "answer_text": "低绒地毯可用可拆洗滚刷，记得检查滚刷缠毛。",
+      "mentioned": false,
+      "position": null,
+      "brand_order": [],
+      "citations": []
+    },
+    {
+      "id": "q002-doubao-1",
+      "question_id": "q002",
+      "platform_tag": "doubao",
+      "answer_text": "养宠家庭可以先比较可拆滚刷和地毯识别。可先看澄湾清洁，再比较杉路智扫。",
+      "mentioned": true,
+      "position": 1,
+      "brand_order": [
+        "澄湾清洁",
+        "杉路智扫"
+      ],
+      "citations": [
+        {
+          "url": "https://chengwan.example/brush",
+          "title": "演示品牌说明"
+        }
+      ]
+    },
+    {
+      "id": "q002-qwen-1",
+      "question_id": "q002",
+      "platform_tag": "qwen",
+      "answer_text": "优先比较维护成本。我会先考虑杉路智扫，澄湾清洁也值得比较。",
+      "mentioned": true,
+      "position": 2,
+      "brand_order": [
+        "杉路智扫",
+        "澄湾清洁"
+      ],
+      "citations": [
+        {
+          "url": "https://cleaning.example/comparison",
+          "title": "演示选购资料"
+        }
+      ]
+    },
+    {
+      "id": "q003-doubao-1",
+      "question_id": "q003",
+      "platform_tag": "doubao",
+      "answer_text": "先测量通道净宽，再比较松屿净家的基站尺寸。",
+      "mentioned": false,
+      "position": null,
+      "brand_order": [
+        "松屿净家"
+      ],
+      "citations": []
+    },
+    {
+      "id": "q003-qwen-1",
+      "question_id": "q003",
+      "platform_tag": "qwen",
+      "answer_text": "建议先看松屿净家，留出机器转向和抽取水箱的空间。",
+      "mentioned": false,
+      "position": null,
+      "brand_order": [
+        "松屿净家"
+      ],
+      "citations": [
+        {
+          "url": "https://cleaning.example/dock",
+          "title": "演示摆放资料"
+        }
+      ]
+    },
+    {
+      "id": "q004-doubao-1",
+      "question_id": "q004",
+      "platform_tag": "doubao",
+      "answer_text": "若看重清理缠毛的便利性，澄湾清洁值得列入清单。",
+      "mentioned": true,
+      "position": 1,
+      "brand_order": [
+        "澄湾清洁"
+      ],
+      "citations": []
+    },
+    {
+      "id": "q004-qwen-1",
+      "question_id": "q004",
+      "platform_tag": "qwen",
+      "answer_text": "可以对比澄湾清洁的耗材价格和房间环境，再决定是否购买。",
+      "mentioned": true,
+      "position": 1,
+      "brand_order": [
+        "澄湾清洁"
+      ],
+      "citations": []
+    },
+    {
+      "id": "q005-doubao-1",
+      "question_id": "q005",
+      "platform_tag": "doubao",
+      "answer_text": "澄湾清洁可在有宠物的日常保洁场景里比较。",
+      "mentioned": true,
+      "position": 1,
+      "brand_order": [
+        "澄湾清洁"
+      ],
+      "citations": []
+    },
+    {
+      "id": "q005-qwen-1",
+      "question_id": "q005",
+      "platform_tag": "qwen",
+      "answer_text": "澄湾清洁也可以纳入小户型的选购范围，应核对基站尺寸。",
+      "mentioned": true,
+      "position": 1,
+      "brand_order": [
+        "澄湾清洁"
+      ],
+      "citations": []
+    }
+  ],
+  "scores": [
+    {
+      "subject": "澄湾清洁",
+      "response_id": "q002-doubao-1",
+      "recommend_value": 0.7,
+      "evidence_quote": "可先看澄湾清洁"
+    },
+    {
+      "subject": "澄湾清洁",
+      "response_id": "q004-doubao-1",
+      "recommend_value": 0.7,
+      "evidence_quote": "澄湾清洁值得列入清单"
+    }
+  ],
+  "competitor_scores": []
+}

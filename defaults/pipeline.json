@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "pipeline-default-20261110",
+  "description": "全项目默认运行配置。键名与 geo-scope-pipeline/run.py 的配置一致；项目在 project.json 的 config.pipeline 中只写需要改变的键，写 null 表示删除该键。",
+  "platforms": {
+    "set": ["doubao", "deepseek", "qwen", "ernie", "yuanbao", "kimi"],
+    "weight_profile": "balanced-20261027-v1",
+    "params": {}
+  },
+  "pipeline": {
+    "samples_per_question": 1,
+    "question_review_required": true,
+    "require_complete": true,
+    "collection_profile": "bounded-kimi-20261028-v1",
+    "collect_workers": "auto",
+    "collect_workers_by_platform": {"doubao": 16, "deepseek": 16, "qwen": 16, "ernie": 16, "yuanbao": 16, "kimi": 6},
+    "collect_attempts": 2,
+    "collect_retry_backoff_seconds": 2,
+    "collect_adaptive": {
+      "enabled": true,
+      "initial_workers_by_platform": {"doubao": 8, "deepseek": 8, "qwen": 8, "ernie": 8, "yuanbao": 8, "kimi": 6},
+      "min_workers": 2,
+      "increase_after_successes": 4,
+      "increase_step": 2,
+      "cooldown_seconds": 2
+    },
+    "judge_workers": 8
+  },
+  "notes": {
+    "collect_workers": "auto 表示按所选平台的 collect_workers_by_platform 求和；按平台的并发表会自动裁剪到所选平台。",
+    "require_complete": "缺格不计零分；不完整批次不能生成正式报告。",
+    "question_review_required": "题库必须先经人工审核（questions.approval.json）才会采集。"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "geo-data-report",
+  "name": "GEO 数据报告（拆解版）",
+  "kind": "renderer",
+  "description": "逐指标拆解的长报告：每个视图配口径说明、逐条回答证据与原始文件追溯。",
+  "use_when": "需要审计口径、逐条核对回答证据，或作为正式报告的数据附录时。",
+  "formats": {
+    "html": "geo.report_html:render_html"
+  },
+  "accepts": [
+    "issuer"
+  ],
+  "algorithm": "engine-fixed",
+  "projects": [
+    "*"
+  ],
+  "source": [
+    "geo-scope-pipeline/geo/report_html.py"
+  ],
+  "defaults": {}
+}

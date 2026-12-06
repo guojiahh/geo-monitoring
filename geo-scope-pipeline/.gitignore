@@ -1,0 +1,19 @@
+# 运行产物：原始回答、评审证据、报告（可能含真实品牌数据，不进仓库）
+data/
+out/
+
+# 密钥与本地环境
+.env
+.env.*
+*.key
+*.pem
+config/local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+.DS_Store

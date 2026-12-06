@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "geo-visibility-reader",
+  "version": "2.15",
+  "content_schema": 2,
+  "name": "AI 可见度阅读版（品牌专属交互网页）",
+  "kind": "renderer",
+  "description": "品牌专属阅读版 2.15。发现区先讲结论，再读典型证据。同题按平台计数，综合榜每个品牌可直达一条典型回答。完整问答按自然题与品牌点名题展示，共用搜索。点名题可并为问题、结论和原答三栏。",
+  "use_when": "给品牌方的交互阅读报告。按本品牌官网视觉和本批数据生成。新报告使用 schema 2 填写样例与逐题复核文件。同题各平台各一份回答。",
+  "formats": {
+    "html": "geo.report_reader:render"
+  },
+  "accepts": [
+    "content"
+  ],
+  "algorithm": "engine-fixed",
+  "projects": [
+    "*"
+  ],
+  "source": [
+    "geo-scope-pipeline/geo/report_reader.py",
+    "geo-scope-pipeline/geo/report_reader.css",
+    "geo-scope-pipeline/geo/report_reader.js",
+    "geo-scope-pipeline/geo/report_reader_findings.css",
+    "geo-scope-pipeline/geo/report_reader_evidence.py",
+    "geo-scope-pipeline/geo/report_reader_evidence.css",
+    "geo-scope-pipeline/geo/report_reader_evidence.js",
+    "geo-scope-pipeline/geo/report_reader_contract.py",
+    "geo-scope-pipeline/geo/report_reader_leaders.py",
+    "geo-scope-pipeline/geo/report_reader_competitors.py"
+  ],
+  "defaults": {
+    "content": null
+  },
+  "samples": [
+    "geo-scope-pipeline/examples/reader-brand.example/content.json"
+  ]
+}

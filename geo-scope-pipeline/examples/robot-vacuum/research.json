@@ -1,0 +1,20 @@
+{
+ "brand": "追觅",
+ "summary": "示例调研：扫地机器人品类，只用来演示输入格式。竞品、画像和场景都可以换成你自己的。",
+ "competitors": [
+  {"name": "石头", "aliases": ["石头", "石头科技", "Roborock"], "reason": "同品类主流品牌"},
+  {"name": "科沃斯", "aliases": ["科沃斯", "Ecovacs"], "reason": "同品类主流品牌"},
+  {"name": "云鲸", "aliases": ["云鲸", "Narwal"], "reason": "同品类主流品牌"},
+  {"name": "小米", "aliases": ["小米", "米家", "Xiaomi"], "reason": "同品类主流品牌"}
+ ],
+ "personas": [
+  {"name": "新房业主", "concerns": ["预算有限"]},
+  {"name": "养宠家庭", "concerns": ["宠物掉毛多"]},
+  {"name": "双职工上班族", "concerns": ["没时间打扫"]},
+  {"name": "有小孩的家庭", "concerns": ["怕噪音"]}
+ ],
+ "tracks": [
+  {"name": "选购", "desc": "买之前怎么选"},
+  {"name": "使用与售后", "desc": "买之后好不好用、坏了怎么办"}
+ ]
+}

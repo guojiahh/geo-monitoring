@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "title": "澄湾清洁 · AI 可见度离线演示",
+  "description": "此报告使用虚构品牌、平台展示名、回答、引用和评分来演示阅读功能。",
+  "logo": {
+    "path": "logo.svg",
+    "alt": "澄湾清洁演示标志",
+    "width": 120,
+    "height": 36
+  },
+  "theme": {
+    "primary": "#12483d",
+    "accent": "#ffcd72",
+    "source": {
+      "page": "https://chengwan.example/",
+      "basis": "为虚构品牌制作的演示标志与主题色"
+    }
+  },
+  "hero": {
+    "kicker": "演示数据 · 虚构品牌",
+    "title_lines": [
+      "澄湾清洁",
+      "AI 可见度离线演示"
+    ],
+    "deck": "用 5 道问题和 10 份示例回答体验品牌可见度、逐题比较与原答检索。"
+  },
+  "findings": {
+    "conclusions": [
+      {
+        "scope": "natural",
+        "title": "选购题两份示例都提到澄湾清洁",
+        "text": "从是否出现到是否先被提到，可以在两份演示回答中逐项核对。"
+      },
+      {
+        "scope": "brand",
+        "title": "点名后，回答补充了购买条件",
+        "text": "示例提到了耗材、房间条件和清洁滚刷的便利性。"
+      }
+    ],
+    "evidence": [
+      {
+        "response_id": "q002-doubao-1",
+        "summary": "回答建议先比较滚刷可维护性和地毯识别。",
+        "quote": "可先看澄湾清洁，再比较杉路智扫。",
+        "analysis": "在这份演示回答里，澄湾清洁先被列为备选。"
+      },
+      {
+        "response_id": "q004-qwen-1",
+        "summary": "回答要求将耗材与使用环境纳入决定。",
+        "quote": "对比澄湾清洁的耗材价格和房间环境",
+        "analysis": "点名题展示购买条件。"
+      }
+    ]
+  },
+  "answer_review": {
+    "source": "results",
+    "brand_evaluation_ids": [
+      "q004"
+    ],
+    "brand_cognition_ids": [
+      "q005"
+    ]
+  },
+  "categories": {
+    "question_leaders": {
+      "path": "question-leaders.json"
+    }
+  },
+  "sources": {
+    "official_domains": [
+      "chengwan.example"
+    ]
+  }
+}

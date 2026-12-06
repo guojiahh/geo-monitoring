@@ -1,0 +1,80 @@
+{
+  "_comment": "权威数据契约示例。仅供测试与对齐字段用，绝不进入真实报告。",
+  "meta": {
+    "brand": "青禾思维",
+    "aliases": ["青禾思维", "青禾"],
+    "industry": "少儿数理思维/在线素质教育",
+    "platform": "豆包（doubao-seed-2-1-turbo-260628 + websearch）",
+    "collected_start": "2026-07-26T10:00:00+08:00",
+    "collected_end": "2026-07-26T12:30:00+08:00",
+    "n_questions": 2,
+    "n_calls": 2,
+    "generator": "geo-scope"
+  },
+  "questions": [
+    {"id": "q01", "text": "6岁孩子数学思维启蒙课有哪些推荐？", "kind": "category", "persona": "一线城市宝妈", "intent": "品类选购推荐"},
+    {"id": "q02", "text": "青禾思维的课程怎么样，值得报吗？", "kind": "brand", "persona": "犹豫期家长", "intent": "品牌口碑求证"}
+  ],
+  "competitors": ["学而思", "白鲸思维", "豆神教育", "你拍一"],
+  "responses": [
+    {
+      "id": "q01-1",
+      "question_id": "q01",
+      "raw_file": "data/raw/q01-1.json",
+      "answer_text": "推荐几家：1. 学而思思维课……2. 青禾思维，主打直播小班……3. 白鲸思维……",
+      "mentioned": true,
+      "position": 2,
+      "brand_order": ["学而思", "青禾思维", "白鲸思维"],
+      "citations": [
+        {"title": "2026年少儿思维课测评", "url": "https://zhuanlan.zhihu.com/p/123"},
+        {"title": "思维课怎么选", "url": "https://www.sohu.com/a/456"}
+      ]
+    },
+    {
+      "id": "q02-1",
+      "question_id": "q02",
+      "raw_file": "data/raw/q02-1.json",
+      "answer_text": "青禾思维整体口碑不错，直播小班互动性强，但价格偏高……",
+      "mentioned": true,
+      "position": 1,
+      "brand_order": ["青禾思维"],
+      "citations": [
+        {"title": "青禾思维深度测评", "url": "https://zhuanlan.zhihu.com/p/789"}
+      ]
+    }
+  ],
+  "rubric": {
+    "scale": "0~1",
+    "levels": [
+      {"score": 0.0, "label": "未提及或负面劝退"},
+      {"score": 0.5, "label": "仅中性提及"},
+      {"score": 0.8, "label": "正面推荐"},
+      {"score": 0.9, "label": "强烈推荐/首选"}
+    ],
+    "generated_by": "doubao-seed-2-1-turbo-260628",
+    "rubric_raw_file": "data/raw/rubric.json"
+  },
+  "scores": [
+    {"response_id": "q01-1", "recommend_value": 0.8, "evidence_quote": "青禾思维，主打直播小班", "judge_raw_file": "data/raw/judge-q01-1.json"},
+    {"response_id": "q02-1", "recommend_value": 0.7, "evidence_quote": "整体口碑不错……但价格偏高", "judge_raw_file": "data/raw/judge-q02-1.json"}
+  ],
+  "metrics": {
+    "青禾思维": {"exposure_rate": 1.0, "avg_rank": 1.5, "avg_recommend": 0.75, "n": 2},
+    "学而思": {"exposure_rate": 0.5, "avg_rank": 1.0, "avg_recommend": null, "n": 2},
+    "白鲸思维": {"exposure_rate": 0.5, "avg_rank": 3.0, "avg_recommend": null, "n": 2},
+    "豆神教育": {"exposure_rate": 0.0, "avg_rank": null, "avg_recommend": null, "n": 2},
+    "你拍一": {"exposure_rate": 0.0, "avg_rank": null, "avg_recommend": null, "n": 2}
+  },
+  "sources": {
+    "clusters": [
+      {"domain": "zhihu.com", "site": "知乎", "count": 2, "sample_urls": ["https://zhuanlan.zhihu.com/p/123", "https://zhuanlan.zhihu.com/p/789"]},
+      {"domain": "sohu.com", "site": "搜狐", "count": 1, "sample_urls": ["https://www.sohu.com/a/456"]}
+    ],
+    "total_citations": 3
+  },
+  "impressions": {
+    "positive": [{"title": "直播小班互动强", "evidence_response_id": "q02-1"}],
+    "negative": [{"title": "价格偏高", "evidence_response_id": "q02-1"}]
+  },
+  "extras_freeform": "CC 自由发挥区：产品占位、声量对比等，渲染时置于报告下部。"
+}

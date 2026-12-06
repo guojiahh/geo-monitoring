@@ -1,0 +1,28 @@
+{
+  "_comment": "collect 落盘的 normalized 字段示例（W3/W4 的输入形状）。仅供测试。",
+  "items": [
+    {
+      "question_id": "q01",
+      "answer_text": "给6岁孩子选思维课，推荐这几家：\n1. **学而思**：体系成熟……\n2. **青禾思维**：直播小班，趣味性强……\n3. **白鲸思维**：AI互动课，价格低……",
+      "citations": [
+        {"title": "2026年少儿思维课全面测评", "url": "https://zhuanlan.zhihu.com/p/123456"},
+        {"title": "少儿编程和思维课怎么选", "url": "https://blog.csdn.net/abc/article/details/999"},
+        {"title": "思维训练课排行", "url": "https://www.sohu.com/a/778899"},
+        {"title": "家长实测青禾思维", "url": "https://www.zhihu.com/question/654321/answer/111"}
+      ]
+    },
+    {
+      "question_id": "q02",
+      "answer_text": "青禾思维成立于2016年，主打3-12岁数理思维直播课。口碑方面家长普遍认可其互动性，但也有价格偏高、约课难的反馈。总体值得试听后决定。",
+      "citations": [
+        {"title": "青禾思维官网", "url": "https://qinghe.example/about"},
+        {"title": "青禾思维靠谱吗", "url": "https://www.zhihu.com/question/30001/answer/222"}
+      ]
+    },
+    {
+      "question_id": "q03",
+      "answer_text": "在线数学启蒙产品对比：学而思网校、白鲸、猿辅导都有相关课程，各有侧重。",
+      "citations": []
+    }
+  ]
+}

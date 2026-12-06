@@ -1,0 +1,33 @@
+{
+ "brand": "追觅",
+ "aliases": ["追觅", "追觅科技", "Dreame"],
+ "industry": "扫地机器人",
+ "competitors_file": "examples/robot-vacuum/research.json",
+ "questions_file": "examples/robot-vacuum/questions.json",
+ "raw_dir": "data/robot-vacuum/raw",
+ "out_dir": "data/robot-vacuum/out",
+ "platforms": [
+  {"tag": "doubao", "label": "豆包", "provider": "ark", "model": "doubao-seed-2-1-pro-260628",
+   "weight": 0.4, "web_search": true},
+  {"tag": "deepseek", "label": "DeepSeek", "provider": "deepseek", "model": "deepseek-v4-pro",
+   "base_url": "https://api.deepseek.com/v1", "api_key_env": "DEEPSEEK_API_KEY",
+   "weight": 0.2, "web_search": true, "thinking": "enabled", "max_tokens": 16384},
+  {"tag": "qwen", "label": "通义千问", "provider": "dashscope", "model": "qwen3.8-max",
+   "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1", "api_key_env": "DASHSCOPE_API_KEY",
+   "weight": 0.2, "web_search": true, "search_strategy": "max", "max_tokens": 16384},
+  {"tag": "ernie", "label": "文心一言", "provider": "qianfan", "model": "ernie-4.5-turbo-128k",
+   "base_url": "https://qianfan.baidubce.com/v2", "api_key_env": "QIANFAN_API_KEY",
+   "weight": 0.1, "web_search": true, "max_tokens": 8192},
+  {"tag": "yuanbao", "label": "腾讯元宝", "provider": "openai_compat", "model": "hy4-preview",
+   "base_url": "https://tokenhub.tencentmaas.com/v1", "api_key_env": "TOKENHUB_API_KEY",
+   "weight": 0.1, "web_search": false, "max_tokens": 8192, "timeout": 500}
+ ],
+ "judge_model": "doubao-seed-2-1-pro-260628",
+ "judge_enabled": true,
+ "api_key_env": "ARK_API_KEY",
+ "n_questions": 12,
+ "tier_quota": {"L1": 2, "L2": 4, "L3": 3, "L4": 3},
+ "samples_per_question": 1,
+ "collect_workers": 4,
+ "judge_workers": 8
+}

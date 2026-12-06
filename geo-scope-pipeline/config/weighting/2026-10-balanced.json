@@ -1,0 +1,23 @@
+{
+  "version": "balanced-20261027-v1",
+  "adopted_at": "2026-10-27",
+  "method": "manual_balanced_policy",
+  "estimated": true,
+  "description": "六平台人工平衡权重。参考公开的活跃度梯队，保留每个平台的比较贡献。权重用于汇总指标。",
+  "reference_period": "2026-09-01/2026-09-30",
+  "reference_url": "https://www.10100.com/article/152900295",
+  "weights": {
+    "doubao": 0.4,
+    "qwen": 0.2,
+    "deepseek": 0.15,
+    "yuanbao": 0.1,
+    "kimi": 0.08,
+    "ernie": 0.07
+  },
+  "policy_constraints": {
+    "maximum_platform_weight": 0.4,
+    "minimum_platform_weight": 0.07,
+    "sum": 1
+  },
+  "formula_scope": "仅替换config.platforms[].weight；原版40/30/30结构不改，有效推荐率仍合并样本计算。"
+}

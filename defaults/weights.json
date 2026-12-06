@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "description": "平台权重方案。权重是版本化的项目策略，不是市场份额或模型能力排名；项目用 platforms.weight_profile 选方案，或用 platforms.weights 写自己的权重（须覆盖所选平台且合计为 1）。",
+  "profiles": {
+    "balanced-20261027-v1": {
+      "label": "六平台综合平衡权重",
+      "weights": {"doubao": 0.4, "qwen": 0.2, "deepseek": 0.15, "yuanbao": 0.1, "kimi": 0.08, "ernie": 0.07},
+      "evidence_file": "geo-scope-pipeline/config/weighting/2026-10-balanced.json",
+      "config_meta": {
+        "version": "balanced-20261027-v1",
+        "method": "manual_balanced_policy",
+        "estimated": true,
+        "reference_period": "2026-09-01/2026-09-30",
+        "evidence_file": "config/weighting/2026-10-balanced.json"
+      }
+    },
+    "original-report-five": {
+      "label": "原版报告五渠道权重（不含 Kimi）",
+      "weights": {"doubao": 0.485, "deepseek": 0.2, "qwen": 0.12, "ernie": 0.085, "yuanbao": 0.11},
+      "evidence_file": "docs/algorithm.md",
+      "config_meta": {
+        "version": "original-report-five",
+        "method": "original_report_weights",
+        "estimated": false
+      }
+    }
+  }
+}

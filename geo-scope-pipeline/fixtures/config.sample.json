@@ -1,0 +1,31 @@
+{
+ "brand": "青禾思维",
+ "aliases": [
+  "青禾思维",
+  "青禾英语",
+  "青禾"
+ ],
+ "industry": "少儿英语/英语启蒙",
+ "competitors_file": "data/out/research.json",
+ "questions_file": "data/out/questions.json",
+ "platforms": [
+  {
+   "tag": "doubao_free",
+   "label": "豆包免费版",
+   "model": "doubao-seed-2-1-turbo-260628",
+   "weight": 1.0,
+   "web_search": true
+  }
+ ],
+ "judge_model": "doubao-seed-2-1-pro-260628",
+ "api_key_env": "ARK_API_KEY",
+ "n_questions": 100,
+ "tier_quota": {
+  "L1": 15,
+  "L2": 35,
+  "L3": 30,
+  "L4": 20
+ },
+ "samples_per_question": 1,
+ "collect_workers": 4
+}

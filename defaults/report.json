@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "description": "报告默认设置。模板在 templates/<模板>/template.json 中给出自己的默认值，项目在 project.json 的 report 段落中覆盖；顺序为 本文件 → 模板 → 项目 → 报告类型 → 命令行。",
+  "default_template": "geo-board",
+  "settings": {
+    "issuer": null,
+    "extra_notes": [],
+    "links": []
+  },
+  "file_name": "{date}_{project}_{type}_{version}{suffix}.{ext}",
+  "notes": {
+    "issuer": "报告署名 {name, small, tagline, logo, product_board}；null 时使用流水线默认署名 GEO-Scope。",
+    "extra_notes": "补充到报告披露事项最前面的说明（仪表盘只显示前 4 条）；只能补充，不会删除运行时已有的披露。",
+    "links": "仪表盘底部互链 [[文字, 地址], ...]；其他模板忽略。"
+  }
+}

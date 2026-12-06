@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "geo-markdown",
+  "name": "GEO Markdown 底稿",
+  "kind": "renderer",
+  "description": "纯文本 Markdown 报告，便于改写成日报、飞书文档或二次加工。",
+  "use_when": "要在文档工具里继续编辑，或给日报/周报提供底稿时。",
+  "formats": {
+    "md": "geo.report:render"
+  },
+  "accepts": [],
+  "algorithm": "engine-fixed",
+  "projects": [
+    "*"
+  ],
+  "source": [
+    "geo-scope-pipeline/geo/report.py"
+  ],
+  "defaults": {}
+}

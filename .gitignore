@@ -1,0 +1,22 @@
+# Local credentials and environments
+.env
+.env.*
+*.key
+*.pem
+*.p12
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+
+# Local brand working files. The public examples live in examples/.
+/projects/*
+!/projects/README.md
+/reports/*
+!/reports/README.md
+/work/*
+!/work/README.md
+/data/
+/out/

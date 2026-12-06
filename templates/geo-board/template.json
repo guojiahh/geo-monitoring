@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "geo-board",
+  "name": "GEO 仪表盘（概览版）",
+  "kind": "renderer",
+  "description": "一页式仪表盘：综合分排行、四态结局、平台/场景/画像拆解、信源与检索行为。全项目默认模板。",
+  "use_when": "新项目首轮检测、给客户的概览、需要快速看全貌时。",
+  "formats": {
+    "html": "geo.report_board:render"
+  },
+  "accepts": [
+    "issuer",
+    "extra_notes",
+    "links"
+  ],
+  "algorithm": "engine-fixed",
+  "projects": [
+    "*"
+  ],
+  "source": [
+    "geo-scope-pipeline/geo/report_board.py"
+  ],
+  "defaults": {}
+}

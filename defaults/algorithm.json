@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "geo-default-v1",
+  "description": "全项目默认算法：评审裁判、推荐判定、自然口径和综合分。项目可在 project.json 的 config.algorithm 中微调；engine_fixed 中的参数目前写在流水线代码里，覆盖它们会被工具拒绝，避免出现“配置改了但计算没变”。",
+  "algorithm": {
+    "judge": {
+      "enabled": true,
+      "model": "doubao-seed-2-1-lite-260915",
+      "api_key_env": "ARK_API_KEY",
+      "chain": [{"tag": "ark", "provider": "ark"}]
+    },
+    "natural_tier_weights": null,
+    "recommend_threshold": 0.6,
+    "natural_tiers": ["L1", "L2", "L3"],
+    "score_weights": {"mention": 40, "position": 30, "recommendation": 30},
+    "rank_cutoff": 5,
+    "low_exposure_threshold": 0.2
+  },
+  "engine_fixed": {
+    "recommend_threshold": "geo-scope-pipeline/geo/metrics.py RECOMMEND_THRESHOLD",
+    "natural_tiers": "geo-scope-pipeline/run.py 与 geo/blend.py：L4 点名题不进自然口径",
+    "score_weights": "geo-scope-pipeline/geo/report_board.py W_MIND / W_RANK / W_WOM",
+    "rank_cutoff": "geo-scope-pipeline/geo/report_board.py RANK_FLOOR",
+    "low_exposure_threshold": "geo-scope-pipeline/geo/report_board.py CONF_FLOOR"
+  },
+  "notes": {
+    "有效推荐率": "提及且推荐值≥0.60的自然回答数÷全部有效自然回答数，跨平台合并计数，不按平台权重加权；自然露出与条件平均位次仍按平台权重合成。",
+    "judge.chain": "默认只用一个裁判且不自动降级（同尺同裁判）；裁判不可用时停止，而不是换裁判继续。",
+    "natural_tier_weights": "null 表示自然口径各层按样本合并；需要分层加权时写 {\"L1\":..,\"L2\":..,\"L3\":..}。",
+    "公式": "综合分 = 40×自然露出率 + 30×位次分×min(露出率/0.2,1) + 30×有效推荐率；位次分 = clamp((5−平均位次)/4,0,1)。详见 docs/algorithm.md。"
+  }
+}

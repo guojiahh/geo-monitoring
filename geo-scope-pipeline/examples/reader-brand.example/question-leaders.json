@@ -1,0 +1,103 @@
+{
+  "mode": "mention-frequency",
+  "source_sha256": "968ba701e40e2182768f4a6e190f465e0e00a0be094b8111efb3649fc4de2ca1",
+  "questions": [
+    {
+      "id": "q001",
+      "text": "家里有猫，怎么减少地毯上的浮毛？",
+      "track": "家庭清洁",
+      "cells": [
+        {
+          "response_id": "q001-doubao-1",
+          "platform_tag": "doubao",
+          "candidates": []
+        },
+        {
+          "response_id": "q001-qwen-1",
+          "platform_tag": "qwen",
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "id": "q002",
+      "text": "养宠家庭选扫地机器人，优先看哪些配置？",
+      "track": "扫地机选购",
+      "cells": [
+        {
+          "response_id": "q002-doubao-1",
+          "platform_tag": "doubao",
+          "candidates": [
+            {
+              "name": "澄湾清洁",
+              "alias": "澄湾清洁"
+            },
+            {
+              "name": "杉路智扫",
+              "alias": "杉路智扫"
+            }
+          ],
+          "explicit": [
+            "澄湾清洁"
+          ],
+          "explicit_quotes": [
+            "可先看澄湾清洁"
+          ]
+        },
+        {
+          "response_id": "q002-qwen-1",
+          "platform_tag": "qwen",
+          "candidates": [
+            {
+              "name": "杉路智扫",
+              "alias": "杉路智扫"
+            },
+            {
+              "name": "澄湾清洁",
+              "alias": "澄湾清洁"
+            }
+          ],
+          "explicit": [
+            "杉路智扫"
+          ],
+          "explicit_quotes": [
+            "我会先考虑杉路智扫"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q003",
+      "text": "走廊不到一米宽，哪些扫地机器人基站更容易摆放？",
+      "track": "扫地机选购",
+      "cells": [
+        {
+          "response_id": "q003-doubao-1",
+          "platform_tag": "doubao",
+          "candidates": [
+            {
+              "name": "松屿净家",
+              "alias": "松屿净家"
+            }
+          ]
+        },
+        {
+          "response_id": "q003-qwen-1",
+          "platform_tag": "qwen",
+          "candidates": [
+            {
+              "name": "松屿净家",
+              "alias": "松屿净家"
+            }
+          ],
+          "explicit": [
+            "松屿净家"
+          ],
+          "explicit_quotes": [
+            "建议先看松屿净家"
+          ]
+        }
+      ]
+    }
+  ]
+}
