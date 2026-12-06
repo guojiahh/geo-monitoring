@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="体验 GEO 监测的 AI 可见度报告，查看同一道问题在两个平台的虚构回答、品牌位置和引用。">
+  <meta name="theme-color" content="#edf0fa">
+  <title>GEO 监测 | AI 可见度演示</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="GEO 监测演示首页">
+        <span class="brand-symbol" aria-hidden="true"></span>
+        <span>GEO 监测</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#report-views">报告视图</a>
+        <a href="#showcase">成品案例</a>
+        <a href="https://github.com/guojiahh/geo-monitoring">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="intro">
+          <h1 id="hero-title">AI 回答里，<br>品牌在哪里？</h1>
+          <p>从提问到原答，看看品牌有没有被提到、在哪个位置出现，以及回答引用了什么资料。</p>
+          <a class="primary-action" href="reader.html">打开交互报告</a>
+          <p class="sample-scope">5 道问题 <span aria-hidden="true">/</span> 10 份虚构回答</p>
+        </div>
+
+        <section class="evidence" aria-labelledby="evidence-title">
+          <header class="evidence-header">
+            <h2 id="evidence-title">同题对照</h2>
+            <span class="sample-label">虚构样本</span>
+          </header>
+          <div class="question-tabs" role="tablist" aria-label="切换演示问题" hidden>
+            <button type="button" id="pets-tab" role="tab" aria-controls="pets-panel" aria-selected="true">养宠选购</button>
+            <button type="button" id="hallway-tab" role="tab" aria-controls="hallway-panel" aria-selected="false" tabindex="-1">窄走廊摆放</button>
+          </div>
+
+          <div class="comparison" id="pets-panel" aria-labelledby="pets-question">
+            <h3 id="pets-question">养宠家庭选扫地机器人，优先看哪些配置？</h3>
+            <ul class="answers">
+              <li class="answer">
+                <div class="answer-meta">
+                  <span class="platform">演示平台 A</span>
+                  <span class="position">澄湾清洁第 1 位</span>
+                </div>
+                <blockquote>养宠家庭可以先比较可拆滚刷和地毯识别。可先看<mark>澄湾清洁</mark>，再比较杉路智扫。</blockquote>
+                <p class="citation">引用：演示品牌说明</p>
+              </li>
+              <li class="answer">
+                <div class="answer-meta">
+                  <span class="platform">演示平台 B</span>
+                  <span class="position">澄湾清洁第 2 位</span>
+                </div>
+                <blockquote>优先比较维护成本。我会先考虑杉路智扫，<mark>澄湾清洁</mark>也值得比较。</blockquote>
+                <p class="citation">引用：演示选购资料</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="comparison" id="hallway-panel" aria-labelledby="hallway-question">
+            <h3 id="hallway-question">走廊不到一米宽，哪些扫地机器人基站更容易摆放？</h3>
+            <ul class="answers">
+              <li class="answer">
+                <div class="answer-meta">
+                  <span class="platform">演示平台 A</span>
+                  <span class="position position-absent">未提及澄湾清洁</span>
+                </div>
+                <blockquote>先测量通道净宽，再比较松屿净家的基站尺寸。</blockquote>
+                <p class="citation">无返回引用</p>
+              </li>
+              <li class="answer">
+                <div class="answer-meta">
+                  <span class="platform">演示平台 B</span>
+                  <span class="position position-absent">未提及澄湾清洁</span>
+                </div>
+                <blockquote>建议先看松屿净家，留出机器转向和抽取水箱的空间。</blockquote>
+                <p class="citation">引用：演示摆放资料</p>
+              </li>
+            </ul>
+          </div>
+          <p class="evidence-footnote">位置按品牌在原答中的首次出现顺序计算。</p>
+        </section>
+      </section>
+
+      <section class="views" id="report-views" aria-labelledby="views-title">
+        <h2 id="views-title">演示报告视图</h2>
+        <ul class="view-list">
+          <li><a href="board.html"><strong>仪表盘</strong><span>品牌排名、平台差异和信源</span></a></li>
+          <li><a href="data-report.html"><strong>数据报告</strong><span>按题分组的指标和回答明细</span></a></li>
+          <li><a href="report.html"><strong>Markdown 报告</strong><span>便于复制和编辑的文字版</span></a></li>
+        </ul>
+      </section>
+
+      <section class="showcase" id="showcase" aria-labelledby="showcase-title">
+        <header class="showcase-heading">
+          <h2 id="showcase-title">成品案例</h2>
+          <p>打开两份已公开的品牌监测报告，查看真实问题与品牌表现。</p>
+        </header>
+        <ul class="case-list">
+          <li>
+            <a class="case-link" href="showcase/estee-lauder.html">
+              <img src="showcase/estee-lauder-preview.png" alt="" width="1440" height="1000" loading="lazy">
+              <div class="case-description">
+                <h3>雅诗兰黛</h3>
+                <p class="case-topic">美妆品类可见度</p>
+                <p class="case-purpose">按产品选购问题浏览品牌提及与竞品对照。</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="case-link" href="showcase/rio.html">
+              <img src="showcase/rio-preview.jpg" alt="" width="1470" height="704" loading="lazy">
+              <div class="case-description">
+                <h3>RIO 锐澳</h3>
+                <p class="case-topic">预调鸡尾酒可见度</p>
+                <p class="case-purpose">查看消费场景、品牌对照与各平台原答。</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
